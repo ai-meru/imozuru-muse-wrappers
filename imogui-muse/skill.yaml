@@ -1,0 +1,5 @@
+name: "imogui_muse"
+title: "imoguiをMuseで使う（ラッパー）"
+description: "imozuru が集めた原文を検証済みの論・判断材料・知識の地図へ統合する相棒スキル imogui を Muse で使うための差分ラッパー。手順の正本は上流 imogui の SKILL.md で、本スキルは発動・保存先・Gear 3 経路・独立監査など Muse 固有の読み替えだけを持つ。「集めた原文から洞察を出して」「点を線にして判断材料にまとめて」「前提が崩れる条件まで検証して」のような依頼で使う。"
+category: "Work and knowledge"
+include_in_prompt: false

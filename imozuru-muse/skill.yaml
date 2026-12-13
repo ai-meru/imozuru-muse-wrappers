@@ -1,0 +1,5 @@
+name: "imozuru_muse"
+title: "imozuruをMuseで使う（ラッパー）"
+description: "知らない分野を原文まで芋づる式に掘る調査スキル imozuru を Muse で使うための差分ラッパー。手順の正本は上流 imozuru の SKILL.md で、本スキルは保存先・検索・取得・環境変数など Muse 固有の読み替えだけを持つ。「芋づる式に調べて」「この分野をキャッチアップしたい」「原典・原文を落として」のような依頼で使う。"
+category: "Work and knowledge"
+include_in_prompt: false
