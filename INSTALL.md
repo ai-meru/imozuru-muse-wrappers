@@ -14,8 +14,8 @@ The upstream skills themselves are not included in this repository, so fetch the
 ## Supported upstream version
 
 - Repository: https://github.com/MaryCache/imozuru
-- Version: 3.0.0 (tag v3.0.0)
-- Pinned commit: `21740091581f35d6d6e15dfa4c31b7fa84581c59`
+- Version: 3.1.0 (tag v3.1.0)
+- Pinned commit: `e9088064ea1ad4bd714d65791c9619a1a856e14b`
 
 If you use a different commit, the wrappers' interpretations may diverge from the upstream instructions. Start by installing the upstream skills at the pinned commit.
 
@@ -26,7 +26,7 @@ If you use a different commit, the wrappers' interpretations may diverge from th
    ```bash
    git clone https://github.com/MaryCache/imozuru /tmp/imozuru-upstream
    cd /tmp/imozuru-upstream
-   git checkout 21740091581f35d6d6e15dfa4c31b7fa84581c59
+   git checkout e9088064ea1ad4bd714d65791c9619a1a856e14b
    ```
 
 2. Copy the upstream skills without modifying them. Use `$SKILLS` to refer to the destination directory (default: `~/workspace/custom-skills`).

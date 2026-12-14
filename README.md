@@ -23,8 +23,8 @@ The upstream skills themselves are **not** included. The upstream `SKILL.md` is 
 ## Upstream
 
 - Repository: https://github.com/MaryCache/imozuru
-- Supported upstream version: **3.0.0**
-- Pinned commit: `21740091581f35d6d6e15dfa4c31b7fa84581c59`
+- Supported upstream version: **3.1.0**
+- Pinned commit: `e9088064ea1ad4bd714d65791c9619a1a856e14b`
 - Upstream license: MIT (see the upstream repository)
 
 When a new upstream version is released, the wrappers may need to be reviewed. The pinned commit in `manifest.json` is the version these wrappers were verified against.

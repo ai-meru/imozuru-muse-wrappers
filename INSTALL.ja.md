@@ -14,8 +14,8 @@ imozuru-muse-wrappers（imozuru／imogui の Muse 向けラッパー）の設置
 ## 対応する上流
 
 - リポジトリ：https://github.com/MaryCache/imozuru
-- 版：3.0.0（タグ v3.0.0）
-- 基準 commit：`21740091581f35d6d6e15dfa4c31b7fa84581c59`
+- 版：3.1.0（タグ v3.1.0）
+- 基準 commit：`e9088064ea1ad4bd714d65791c9619a1a856e14b`
 
 この commit 以外の版では、ラッパーの読み替えが上流の記述と食い違う可能性があります。まず基準 commit で設置してください。
 
@@ -26,7 +26,7 @@ imozuru-muse-wrappers（imozuru／imogui の Muse 向けラッパー）の設置
    ```bash
    git clone https://github.com/MaryCache/imozuru /tmp/imozuru-upstream
    cd /tmp/imozuru-upstream
-   git checkout 21740091581f35d6d6e15dfa4c31b7fa84581c59
+   git checkout e9088064ea1ad4bd714d65791c9619a1a856e14b
    ```
 
 2. 上流スキルを無改造で配置する。配置先を `$SKILLS`（標準では `~/workspace/custom-skills`）とする。

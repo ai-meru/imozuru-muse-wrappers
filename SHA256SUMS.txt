@@ -1,4 +1,4 @@
-9719cb27e9b8df3facc9b0117e50aabdd0f26da7c34a88b8f11a3b37b11cd6e6  imozuru-muse/SKILL.md
+7eca2c379453a57eaf04d55bb324c43e4bd7aecc0adc7bbd36ff66a1bd11822b  imozuru-muse/SKILL.md
 bc920b43501fa6d6eaee61c9cee6c85594d1b900a3ee8f42778b3122b45fb66e  imozuru-muse/skill.yaml
 21b052b4ff99c7010c669357026bcb13a694d52e55859cd416c81f2f3d658b8a  imogui-muse/SKILL.md
 e9e1a1a6be4180b339b77c0be4fc48a9bee53855a4fe5a0c471d1c828430528c  imogui-muse/skill.yaml
