@@ -1,6 +1,6 @@
 # インストール手順
 
-**日本語** | [English](INSTALL.md)
+**日本語** | [英語](INSTALL.md)
 
 imozuru-muse-wrappers（imozuru／imogui の Muse 向けラッパー）の設置手順です。
 上流スキル本体はこのリポジトリに含まれないため、上流リポジトリから基準 commit で取得して併せて配置します。

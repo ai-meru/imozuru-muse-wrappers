@@ -1,6 +1,6 @@
 # imozuru-muse-wrappers
 
-[日本語](README.ja.md) | **English**
+[Japanese](README.ja.md) | **English**
 
 A collection of wrappers for using MaryCache's [imozuru](https://github.com/MaryCache/imozuru) research skill in Muse.
 

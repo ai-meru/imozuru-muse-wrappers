@@ -1,6 +1,6 @@
 # imozuru-muse-wrappers
 
-**日本語** | [English](README.md)
+**日本語** | [英語](README.md)
 
 MaryCache 氏の調査スキル [imozuru](https://github.com/MaryCache/imozuru) を Muse で使うためのラッパー集。
 

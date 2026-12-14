@@ -1,6 +1,6 @@
 # Installation
 
-[日本語](INSTALL.ja.md) | **English**
+[Japanese](INSTALL.ja.md) | **English**
 
 This guide explains how to install imozuru-muse-wrappers (the Muse wrappers for imozuru and imogui).
 The upstream skills themselves are not included in this repository, so fetch them from the upstream repository at the pinned commit and place them alongside the wrappers.
