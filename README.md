@@ -29,6 +29,12 @@ The upstream skills themselves are **not** included. The upstream `SKILL.md` is 
 
 When a new upstream version is released, the wrappers may need to be reviewed. The pinned commit in `manifest.json` is the version these wrappers were verified against.
 
+## Requirements
+
+- Muse's custom skills directory (`~/workspace/custom-skills/` by default) is available.
+- Python 3.10 or later is available to run the upstream scripts (an upstream requirement).
+- Git is available for downloading and installing the files.
+
 ## Install
 
 Give this repository's URL to Muse and ask it to install the skills according to [INSTALL.md](INSTALL.md). Summary of the steps:
@@ -38,6 +44,15 @@ Give this repository's URL to Muse and ask it to install the skills according to
 3. Copy `imozuru-muse/` and `imogui-muse/` from this repository next to them (all four skills must be placed as sibling directories in the same folder, since imogui references `../imozuru/` via a relative path).
 
 No user data is included, and the wrappers declare no scheduled jobs.
+
+## Usage
+
+After confirming that `imozuru-muse` and `imogui-muse` appear in Muse's skill search, invoke them in natural language (Muse has no slash commands):
+
+- Ask Muse to investigate an unfamiliar field using `imozuru-muse` (following leads through terminology, key figures, media outlets, citations, and authors).
+- Ask Muse to synthesize collected original texts into verified insights using `imogui-muse`.
+
+`imozuru-muse` saves the collected original texts without summarizing them (with the wrappers adapting the Muse research folder location, search methods, and Muse VM operational settings; `dashboard.py --serve` is not used), and `imogui-muse` integrates those texts into verified insights.
 
 ## What is NOT in this repository
 
